@@ -1,23 +1,19 @@
-# BeyondTranslate
+# Beyond Translate (比译)
 
-**BeyondTranslate** (formerly **Biyi**) is a translation app. Translate text from screen selections, screenshots, your clipboard, or direct input.
+[**Beyond Translate**](https://beyondtranslate.com/) is a native, local-first translation app by Jianying Li ([lijy91](https://github.com/lijy91)). Its official Chinese name is **比译**. The English name changed from **Biyi** to **Beyond Translate**. You may also see it written as **BeyondTranslate**.
 
-[Download](https://beyondtranslate.com/)
-
----
+[Download Beyond Translate](https://beyondtranslate.com/download) · [Documentation](https://beyondtranslate.com/docs) · [From Biyi to Beyond Translate](https://beyondtranslate.com/guides/biyi-to-beyond-translate)
 
 English | [简体中文](./README-ZH.md)
 
----
-
 ## Features
 
-- **Screen selection:** Capture and translate text from desktop apps with global shortcuts.
-- **Screenshot OCR:** Recognize and translate text in images and other areas where text cannot be selected.
-- **Multiple translation services:** Choose traditional translation engines or LLM providers to suit your needs.
+- **Translate selected text.** Use a global shortcut to translate text from desktop apps.
+- **Translate screenshots.** Use OCR to read text in images, subtitles and other areas where you cannot select text.
+- **Choose your translation engine.** Run a local model offline or connect a translation service or cloud AI provider.
 
-## Source Code
+## Source code
 
-New versions of BeyondTranslate are no longer open source. This repository provides product information and download links.
+This repository provides product information and download links. Current releases of Beyond Translate are closed source.
 
-Source code for earlier open-source releases is available on the [`legacy` branch](https://github.com/beyondtranslate/beyondtranslate-ce/tree/legacy).
+The [legacy branch](https://github.com/beyondtranslate/beyondtranslate/tree/legacy) contains the source code for earlier open-source releases built with Flutter.
